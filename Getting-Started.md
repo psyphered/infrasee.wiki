@@ -66,3 +66,7 @@ admin:~ admin$ brew install python3
 ```console
 [infrasee (master)]$ source venv/bin/activate
 ```
+#### Install Django
+```console
+pip install Django
+```
