@@ -47,8 +47,7 @@ user:~ user$ source ~/.bash_profile
 [repos]$ mkdir psyphered
 [repos]$ cd psyphered
 ```
-##### Checkout the Infrasee repo
+##### Clone the Infrasee repo
 ```console
-[repos]$ mkdir psyphered
-[repos]$ cd psyphered
+[repos]$ git clone git@github.com:psyphered/infrasee.git infrasee
 ```
