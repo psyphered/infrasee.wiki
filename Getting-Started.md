@@ -66,7 +66,13 @@ admin:~ admin$ brew install python3
 ```console
 [infrasee (master)]$ source venv/bin/activate
 ```
-#### Install Django
+#### Install/Configure Django
+##### Install Django
 ```console
 pip install Django
 ```
+##### Configure DB
+```console
+python manage.py migrate
+```
+
