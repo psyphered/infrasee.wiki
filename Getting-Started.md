@@ -1,13 +1,13 @@
 #### Ensure you have Python 3.X.X installed
 ##### Check your Python version 
 ```console
-cdwood:~ cdwood$ python3
+user:~ user$ python3
 Python 3.5.1 (default, Jan 22 2016, 08:54:32) 
 ```
 ##### Install Python 3.X.X
 If you don't see python 3.X.X or better, install Python using homebrew (if you run as non-admin, you'll need to first su to your admin user before running the following.
 ```console
-cdwood:~ cdwood$ brew install python3
+admin:~ admin$ brew install python3
 ==> Downloading https://homebrew.bintray.com/bottles/python3-3.5.1.el_capitan.bo
 ...
 ==> Summary
@@ -18,11 +18,11 @@ This does the following:
 - update command-line prompt to include the name of the current branch
 - add the ability to fill in Git branch names using tab completion
 ```console
-[~]$ curl -o ~/.git-prompt.sh       -OL cdn.learnenough.com/git-prompt.sh
-[~]$ curl -o ~/.git-completion.bash -OL cdn.learnenough.com/git-completion.bash
-[~]$ chmod +x ~/.git-prompt.sh
-[~]$ chmod +x ~/.git-completion.bash
-[~]$ vi ~/.bash_profile
+user:~ user$ curl -o ~/.git-prompt.sh       -OL cdn.learnenough.com/git-prompt.sh
+user:~ user$ curl -o ~/.git-completion.bash -OL cdn.learnenough.com/git-completion.bash
+user:~ user$ chmod +x ~/.git-prompt.sh
+user:~ user$ chmod +x ~/.git-completion.bash
+user:~ user$ vi ~/.bash_profile
     i
         ...
         # Git configuration
@@ -33,7 +33,7 @@ This does the following:
         # Tab completion for branch names
         source ~/.git-completion.bash
     <esc>wq!
-[~]$ source ~/.bash_profile
+user:~ user$ source ~/.bash_profile
 ```
 #### Pull down our Project from GitHub
 ##### Create a location to store Git repos
