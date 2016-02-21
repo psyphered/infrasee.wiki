@@ -47,3 +47,8 @@ user:~ user$ source ~/.bash_profile
 [repos]$ mkdir psyphered
 [repos]$ cd psyphered
 ```
+##### Checkout the Infrasee repo
+```console
+[repos]$ mkdir psyphered
+[repos]$ cd psyphered
+```
