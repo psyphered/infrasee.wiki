@@ -1,18 +1,4 @@
-#### Ensure you have Python 3.X.X installed
-##### Check your Python version 
-```console
-$ python3 --version
-Python 3.5.1
-```
-##### Install Python 3.X.X
-If you don't see python 3.X.X or better, install Python using homebrew (if you run as non-admin, you'll need to first su to your admin user before running the following.
-```console
-admin:~ admin$ brew install python3
-==> Downloading https://homebrew.bintray.com/bottles/python3-3.5.1.el_capitan.bo
-...
-==> Summary
-🍺  /usr/local/Cellar/python3/3.5.1: 3,438 files, 51.5M
-```
+
 #### Configure your Git Environment
 This does the following (if you want to [learn more](http://www.learnenough.com/git-tutorial#sec-prompt_branches_and_tab_completion)) :
 - update command-line prompt to include the name of the current branch
@@ -50,4 +36,19 @@ user:~ user$ source ~/.bash_profile
 ##### Clone the Infrasee repo
 ```console
 [repos]$ git clone git@github.com:psyphered/infrasee.git infrasee
+```
+#### Ensure you have Python 3.X.X installed
+##### Check your Python version 
+```console
+$ python3 --version
+Python 3.5.1
+```
+##### Install Python 3.X.X
+If you don't see python 3.X.X or better, install Python using homebrew (if you run as non-admin, you'll need to first su to your admin user before running the following.
+```console
+admin:~ admin$ brew install python3
+==> Downloading https://homebrew.bintray.com/bottles/python3-3.5.1.el_capitan.bo
+...
+==> Summary
+🍺  /usr/local/Cellar/python3/3.5.1: 3,438 files, 51.5M
 ```
