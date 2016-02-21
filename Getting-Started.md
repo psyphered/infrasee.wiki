@@ -69,10 +69,11 @@ admin:~ admin$ brew install python3
 #### Install/Configure Django
 ##### Install Django
 ```console
-pip install Django
+[infrasee (master)]$ pip install Django
 ```
 ##### Configure DB
 ```console
-python manage.py migrate
+[infrasee (master)]$ cd infrasee
+[infrasee (master)]$ python manage.py migrate
 ```
 
