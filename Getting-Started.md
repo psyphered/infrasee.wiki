@@ -14,7 +14,7 @@ If you don't see python 3.X.X or better, install Python using homebrew (if you r
 This does the following:
 - update command-line prompt to include the name of the current branch
 - add the ability to fill in Git branch names using tab completion
-
+```console
     [~]$ curl -o ~/.git-prompt.sh       -OL cdn.learnenough.com/git-prompt.sh
     [~]$ curl -o ~/.git-completion.bash -OL cdn.learnenough.com/git-completion.bash
     [~]$ chmod +x ~/.git-prompt.sh
@@ -31,7 +31,7 @@ This does the following:
             source ~/.git-completion.bash
         <esc>wq!
     [~]$ source ~/.bash_profile
-
+```
 #### Pull down our Project from GitHub
 ##### Create a location to store Git repos
     cd ~
