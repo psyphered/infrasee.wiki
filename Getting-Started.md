@@ -14,7 +14,7 @@ admin:~ admin$ brew install python3
 🍺  /usr/local/Cellar/python3/3.5.1: 3,438 files, 51.5M
 ```
 #### Configure your Git Environment
-This does the following:
+This does the following (if you want to [learn more](http://www.learnenough.com/git-tutorial#sec-prompt_branches_and_tab_completion)) :
 - update command-line prompt to include the name of the current branch
 - add the ability to fill in Git branch names using tab completion
 ```console
