@@ -78,9 +78,15 @@ admin:~ admin$ brew install python3
 ```
 ##### Create Damin User
 ```console
+(venv) [infrasee (master)]$ python manage.py createsuperuser
 Username (leave blank to use 'cdwood'): admin
 Email address: admin@infrasee.com
 Password: 
 Password (again): 
 Superuser created successfully.
 ```
+#### Start your fancy new App!
+```console
+(venv) [infrasee (master)]$ python manage.py runserver
+```
+
