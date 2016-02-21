@@ -69,12 +69,12 @@ admin:~ admin$ brew install python3
 #### Install/Configure Django
 ##### Install Django
 ```console
-[infrasee (master)]$ pip install Django
+(venv) [infrasee (master)]$ pip install Django
 ```
 ##### Configure DB
 ```console
-[infrasee (master)]$ cd infrasee
-[infrasee (master)]$ python manage.py migrate
+(venv) [infrasee (master)]$ cd infrasee
+(venv) [infrasee (master)]$ python manage.py migrate
 ```
 ##### Create Damin User
 ```console
