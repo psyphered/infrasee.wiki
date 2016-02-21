@@ -36,5 +36,14 @@ user:~ user$ vi ~/.bash_profile
 user:~ user$ source ~/.bash_profile
 ```
 #### Pull down our Project from GitHub
+Note: we store all our get repos in ~/repos
 ##### Create a location to store Git repos
-    cd ~
+```console
+[~]$ mkdir repos
+[~]$ cd repos
+```
+##### Create a location to store Git repos for team psyphered
+```console
+[repos]$ mkdir psyphered
+[repos]$ cd psyphered
+```
