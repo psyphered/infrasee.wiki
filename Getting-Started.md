@@ -10,3 +10,28 @@ If you don't see python 3.X.X or better, install Python using homebrew (if you r
     ...
     ==> Summary
     🍺  /usr/local/Cellar/python3/3.5.1: 3,438 files, 51.5M
+#### Configure your Git Environment
+This does the following:
+- update command-line prompt to include the name of the current branch
+- add the ability to fill in Git branch names using tab completion
+
+    [~]$ curl -o ~/.git-prompt.sh       -OL cdn.learnenough.com/git-prompt.sh
+    [~]$ curl -o ~/.git-completion.bash -OL cdn.learnenough.com/git-completion.bash
+    [~]$ chmod +x ~/.git-prompt.sh
+    [~]$ chmod +x ~/.git-completion.bash
+    [~]$ ~/.bash_profile
+        i
+            ...
+            # Git configuration
+            # Branch name in prompt
+            source ~/.git-prompt.sh
+            PS1='[\W$(__git_ps1 " (%s)")]\$ '
+            export PROMPT_COMMAND='echo -ne "\033]0;${PWD/#$HOME/~}\007"'
+            # Tab completion for branch names
+            source ~/.git-completion.bash
+        <esc>wq!
+    [~]$ source ~/.bash_profile
+
+#### Pull down our Project from GitHub
+##### Create a location to store Git repos
+    cd ~
