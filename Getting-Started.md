@@ -76,4 +76,11 @@ admin:~ admin$ brew install python3
 [infrasee (master)]$ cd infrasee
 [infrasee (master)]$ python manage.py migrate
 ```
-
+##### Create Damin User
+```console
+Username (leave blank to use 'cdwood'): admin
+Email address: admin@infrasee.com
+Password: 
+Password (again): 
+Superuser created successfully.
+```
