@@ -40,7 +40,7 @@ user:~ user$ source ~/.bash_profile
 #### Ensure you have Python 3.X.X installed
 ##### Check your Python version 
 ```console
-$ python3 --version
+[repos]$ python3 --version
 Python 3.5.1
 ```
 ##### Install Python 3.X.X
@@ -51,4 +51,18 @@ admin:~ admin$ brew install python3
 ...
 ==> Summary
 🍺  /usr/local/Cellar/python3/3.5.1: 3,438 files, 51.5M
+```
+#### Configure Python environment for Infrasee project
+##### Install virtualenv
+```console
+[repos]$ pip3 install virtualenv
+```
+##### Create virtual Python environment
+```console
+[repos]$ cd infrasee
+[infrasee (master)]$ virtualenv venv
+```
+##### Start using the virtual environment
+```console
+[infrasee (master)]$ source venv/bin/activate
 ```
