@@ -91,3 +91,8 @@ Superuser created successfully.
 (venv) [infrasee (master)]$ python manage.py runserver
 ```
 
+##### Browse Admin pages
+http://host:port/admin/
+
+##### Browse API pages
+http://host:port/core/api/
