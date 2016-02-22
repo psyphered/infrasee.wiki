@@ -22,7 +22,8 @@ user:~ user$ vi ~/.bash_profile
 user:~ user$ source ~/.bash_profile
 ```
 #### Pull down our Project from GitHub
-- we store all our get repos locally in ~/repos
+- we store all our Git repos locally in ~/repos
+
 ##### Create a location to store Git repos
 ```console
 [~]$ mkdir repos
