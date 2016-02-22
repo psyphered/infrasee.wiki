@@ -66,17 +66,17 @@ admin:~ admin$ brew install python3
 ```console
 [infrasee (master)]$ source venv/bin/activate
 ```
-#### Install/Configure Django
-##### Install Django
+#### Install/Configure Dependencies (i.e. Django)
+##### Install Dependencies
 ```console
-(venv) [infrasee (master)]$ pip install Django
+(venv) [infrasee (master)]$ pip install -r requirements.txt
 ```
 ##### Configure DB
 ```console
 (venv) [infrasee (master)]$ cd infrasee
 (venv) [infrasee (master)]$ python manage.py migrate
 ```
-##### Create Damin User
+##### Create Admin User
 ```console
 (venv) [infrasee (master)]$ python manage.py createsuperuser
 Username (leave blank to use 'cdwood'): admin
